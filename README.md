@@ -5,7 +5,7 @@
 > English summary: An archived 2020 Discord bot learning project (welcome/leave messages, command modules). Unmaintained; kept for reference.
 
 ## ⚠️ 安全警示（重要）
-本 repo 的 **git 歷史中曾出現真實型態的 Discord token**。目前檔案已清空、程式改為只從環境變數讀 token，但**改 repo 不能止血**：在原 token 被重置/刪除 Application 之前，請勿宣稱或假設它已安全，也不要重用該 token。清史（force-push）未執行。
+本 repo 的 **git 歷史中曾出現真實型態的 Discord token**，維護者已確認該 token 失效。目前檔案已清空、程式改為只從環境變數讀 token；請勿重用歷史中的任何憑證。清史（force-push）未執行。
 
 ## 執行（若仍想試）
 ```bash
