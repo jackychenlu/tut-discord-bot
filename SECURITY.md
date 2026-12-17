@@ -9,4 +9,4 @@
 - 發現歷史紀錄中曾出現的憑證，應立即在原服務重置/撤銷，改 repo 不能止血。
 
 ## 本 repo 特別事項
-歷史中曾出現 Discord token；維護者須在 Discord Developer Portal Reset Token 或刪除 Application，改 repo 不能替代。
+歷史中曾出現 Discord token；維護者已確認該 token 失效。請勿重用歷史中的任何憑證。
